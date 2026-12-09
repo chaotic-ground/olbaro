@@ -136,6 +136,10 @@ export default class OlbaroLinter {
 		this.ignored.add(hash.toString());
 	}
 
+	async clearIgnoredLints(): Promise<void> {
+		this.ignored.clear();
+	}
+
 	async exportIgnoredLints(): Promise<string> {
 		return JSON.stringify([...this.ignored]);
 	}
